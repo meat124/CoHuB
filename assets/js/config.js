@@ -3,7 +3,7 @@
  */
 window.COHUB_CONFIG = {
   // Pill above the title. An empty string hides it.
-  venue: "Under review",
+  venue: "ICLR 2027",
 
   // Each inner list is one line of the author block.
   // Optional fields: url (personal page), notes (keys of authorNotes below).
@@ -59,14 +59,14 @@ window.COHUB_CONFIG = {
 
   // An empty string shows "soon" for the BibTeX button and the Citation section.
   bibtex: [
-    "@article{park2026cohub,",
-    "  title   = {{CoHuB}: A Simulation Benchmark for Multi-Humanoid Collaboration},",
-    "  author  = {Park, Hyunjin and Chae, Jebeom and Park, Minwoo and Park, Sunghyun and",
-    "             Yoo, Hanjun and Choi, Seoyeon and Yoo, Soochul and Seo, Joohwan and",
-    "             Idrees, Sarmad and Hyun, Jae-Sang and Lee, Jongmin and Horowitz, Roberto and",
-    "             Lee, Youngwoon and Choi, Jongeun},",
-    "  journal = {arXiv preprint arXiv:2609.34782},",
-    "  year    = {2026}",
+    "@inproceedings{park2027cohub,",
+    "  title     = {{CoHuB}: A Simulation Benchmark for Multi-Humanoid Collaboration},",
+    "  author    = {Park, Hyunjin and Chae, Jebeom and Park, Minwoo and Park, Sunghyun and",
+    "               Yoo, Hanjun and Choi, Seoyeon and Yoo, Soochul and Seo, Joohwan and",
+    "               Idrees, Sarmad and Hyun, Jae-Sang and Lee, Jongmin and Horowitz, Roberto and",
+    "               Lee, Youngwoon and Choi, Jongeun},",
+    "  booktitle = {International Conference on Learning Representations (ICLR)},",
+    "  year      = {2027}",
     "}"
   ].join("\n"),
 
