@@ -27,8 +27,8 @@ SIM_PY=${COHUB_SIM_PY:-$WT/.venv/bin/python}
 # COHUB_TASK_SET: `all` is the two-robot task set, `all3` the three-robot set.
 TASK_SET=${COHUB_TASK_SET:-all}
 case "$TASK_SET" in
-  all)  TASKS=$MH_ALL_TASKS;  MULTI=multitask;  DEFAULT_REPO=meat000124/CoHuB-2-agents ;;
-  all3) TASKS=$MH_ALL3_TASKS; MULTI=multitask3; DEFAULT_REPO=meat000124/CoHuB-3-agents ;;
+  all)  TASKS=$MH_ALL_TASKS;  MULTI=multitask;  DEFAULT_REPO=meat000124/CoHuB-Dataset ;;
+  all3) TASKS=$MH_ALL3_TASKS; MULTI=multitask3; DEFAULT_REPO=meat000124/CoHuB-Dataset ;;
   *) echo "unknown COHUB_TASK_SET=$TASK_SET (all|all3)" >&2; exit 2 ;;
 esac
 REPO=${COHUB_DATA_REPO:-$DEFAULT_REPO}; DL=$WT/datasets/_hf/${REPO##*/}

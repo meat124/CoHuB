@@ -3,8 +3,7 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2609.34782"><img src="assets/badges/arxiv.svg" alt="arXiv" height="40"></a>&nbsp;
   <a href="https://meat124.github.io/CoHuB/"><img src="assets/badges/project.svg" alt="Project Page" height="40"></a>&nbsp;
-  <img src="assets/badges/dataset2.svg" alt="2-Agent Data (coming soon)" height="40">&nbsp;
-  <img src="assets/badges/dataset3.svg" alt="3-Agent Data (coming soon)" height="40">
+  <a href="https://huggingface.co/datasets/meat000124/CoHuB-Dataset"><img src="assets/badges/dataset.svg" alt="Dataset" height="40"></a>
 </p>
 
 <p align="center">
