@@ -51,9 +51,8 @@ window.COHUB_CONFIG = {
     { id: "paper", label: "Paper", icon: "paper", url: "https://arxiv.org/pdf/2609.34782", where: "title" },
     { id: "arxiv", label: "arXiv", icon: "arxiv", url: "https://arxiv.org/abs/2609.34782", where: "title" },
     { id: "code", label: "Code", icon: "code", url: "https://github.com/meat124/CoHuB", where: "title" },
-    { id: "dataset", label: "Dataset", icon: "data", url: "", where: "title" },
-    { id: "data2", label: "Dataset · 2 humanoids", icon: "data", url: "", where: "data" },
-    { id: "data3", label: "Dataset · 3 humanoids", icon: "data", url: "", where: "data" }
+    { id: "dataset", label: "Dataset", icon: "data", url: "https://huggingface.co/datasets/meat000124/CoHuB-Dataset", where: "title" },
+    { id: "data", label: "Dataset", icon: "data", url: "https://huggingface.co/datasets/meat000124/CoHuB-Dataset", where: "data" }
   ],
   showComingSoon: true,
 
